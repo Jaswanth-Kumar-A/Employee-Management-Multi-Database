@@ -1,0 +1,76 @@
+{
+  "info": {
+    "name": "Employee Management API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Employee - Ravi Kumar",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"firstName\": \"Ravi\",\n  \"lastName\": \"Kumar\",\n  \"address\": \"No. 12, MG Road, Bengaluru\",\n  \"salary\": 45000.0,\n  \"joiningDate\": \"2022-06-01\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8081/api/employees",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8081",
+          "path": ["api", "employees"]
+        }
+      }
+    },
+    {
+      "name": "Create Employee - Asha Patel",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"firstName\": \"Asha\",\n  \"lastName\": \"Patel\",\n  \"address\": \"Flat 5, C Scheme, Ahmedabad\",\n  \"salary\": 52000.0,\n  \"joiningDate\": \"2021-03-10\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8081/api/employees",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8081",
+          "path": ["api", "employees"]
+        }
+      }
+    },
+    {
+      "name": "Get Employee",
+      "request": { "method": "GET", "url": "http://localhost:8081/api/employees/1" }
+    },
+    {
+      "name": "Get All Employees",
+      "request": { "method": "GET", "url": "http://localhost:8081/api/employees" }
+    },
+    {
+      "name": "Update Employee - Sanjay Sharma",
+      "request": {
+        "method": "PUT",
+        "header": [ { "key": "Content-Type", "value": "application/json" } ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"firstName\": \"Sanjay\",\n  \"lastName\": \"Sharma\",\n  \"address\": \"B-4, Connaught Place, New Delhi\",\n  \"salary\": 60000.0,\n  \"joiningDate\": \"2020-11-20\"\n}"
+        },
+        "url": "http://localhost:8081/api/employees/1"
+      }
+    },
+    {
+      "name": "Delete Employee - Priya Nair",
+      "request": { "method": "DELETE", "url": "http://localhost:8081/api/employees/1" }
+    },
+    {
+      "name": "Get Audit",
+      "request": { "method": "GET", "url": "http://localhost:8081/api/employees/audit/1" }
+    }
+  ]
+}
